@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment variable files
+.env
+
+# Optional: If you have IDE-specific files (e.g., VSCode)
+.vscode/
+
+# Optional: OS-specific files
+Thumbs.db      # Windows
